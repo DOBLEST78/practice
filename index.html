@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практика HTTP - Гущина Алина</title> 
+    <!-- Подключаем Tailwind CSS для красоты (как в методичке) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 dark:bg-gray-900 text-gray-900 dark:text-gray-100">
+
+    <div class="container mx-auto p-6 max-w-4xl">
+        <h1 class="text-3xl font-bold mb-2 text-center">Практическая работа: HTTP и fetch</h1>
+        <p class="text-center mb-6 text-gray-600 dark:text-gray-400">Студент: Гущина Алина Артемовна</p> 
+
+        <!-- Блок с кнопками управления -->
+        <div class="flex flex-wrap gap-4 justify-center mb-8">
+            <button id="getPostsBtn" class="bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-6 rounded-lg shadow-md transition duration-200">
+                GET все посты
+            </button>
+            <button id="createPostBtn" class="bg-green-600 hover:bg-green-700 text-white font-medium py-2 px-6 rounded-lg shadow-md transition duration-200">
+                POST создать пост
+            </button>
+            <button id="updatePostBtn" class="bg-yellow-600 hover:bg-yellow-700 text-white font-medium py-2 px-6 rounded-lg shadow-md transition duration-200">
+                PUT обновить пост
+            </button>
+        </div>
+
+        <!-- Контейнер, куда будем выводить результат -->
+        <div id="result" class="bg-white dark:bg-gray-800 rounded-xl shadow-lg p-6 border border-gray-200 dark:border-gray-700 min-h-[200px]">
+            <p class="text-center text-gray-400">Нажмите на кнопку, чтобы загрузить данные</p>
+        </div>
+    </div>
+
+    <!-- Подключаем файл со скриптами -->
+    <script src="script.js"></script>
+</body>
+</html>
